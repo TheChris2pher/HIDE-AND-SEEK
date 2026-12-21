@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: flashlight-hide-and-seek
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    numInstances: 1
