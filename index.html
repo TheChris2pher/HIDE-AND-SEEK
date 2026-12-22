@@ -79,6 +79,7 @@ ul.pl li b{margin-left:auto;color:var(--torch)}
   <div id="card"></div>
 </div>
 
+<script src="/fgwf-ads.js"></script><script>window.FGWF_ADS&&FGWF_ADS.preroll()</script>
 <script>
 {
 /* ---------- maps ---------- */
@@ -472,7 +473,7 @@ async function joinRoom(){
     lastJ='';push(true);cardDirty=true;
   }catch(e){setStatus("Couldn't join the room. Try again.");net=null}
 }
-function leave(){if(net)net.leave().catch(()=>{});net=null;mode='menu';myG=null;ents.clear();bots.length=0;cardKey='';cardDirty=true}
+function leave(){const wasPlaying=mode!=='menu';if(net)net.leave().catch(()=>{});net=null;mode='menu';myG=null;ents.clear();bots.length=0;cardKey='';cardDirty=true;if(wasPlaying&&window.FGWF_ADS)FGWF_ADS.breakAd('leave_game')}
 const rcode=()=>Math.random().toString(36).slice(2,6);
 
 /* ---------- input ---------- */

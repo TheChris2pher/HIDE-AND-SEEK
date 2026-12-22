@@ -10,8 +10,8 @@ const PORT = process.env.PORT || 3000;
 const MAX_ROOM = 24;          // players per room
 const MAX_MSG = 4096;         // bytes per message
 const MAX_RATE = 60;          // messages per second per player
-const FILES = { '/': 'index.html', '/index.html': 'index.html', '/favicon.svg': 'favicon.svg' };
-const TYPES = { html: 'text/html; charset=utf-8', svg: 'image/svg+xml' };
+const FILES = { '/': 'index.html', '/index.html': 'index.html', '/favicon.svg': 'favicon.svg', '/fgwf-ads.js': 'fgwf-ads.js' };
+const TYPES = { html: 'text/html; charset=utf-8', svg: 'image/svg+xml', js: 'application/javascript; charset=utf-8' };
 
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://localhost');
